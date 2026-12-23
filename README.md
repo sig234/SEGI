@@ -33,3 +33,4 @@ scripts/              fetch-images.mjs + images.json
 - Formulaire : `formEndpoint` dans `src/data.js` (Formspree, EmailJS, API...). Vide = ouvre le client mail avec le message pré-rempli.
 - Logo : `public/images/logo.png` (recadré, fond transparent) et `favicon.png`.
 - Partenaire n°5 (`partenaire-5.png`, fichier `732171.png` sur l'ancien site) : indiquez son nom dans `partners`.
+

@@ -4,7 +4,7 @@ export const contact = {
   address: "46 Bd Zerktouni, 5ème étage N° 17, Casablanca, Maroc",
   phones: ["(+212) 701 303 031", "(+212) 520 153 035"],
   email: "info@segi.ma",
-  hours: ["Lundi – Vendredi : 8h30 – 18h30", "Samedi : 8h30 – 13h"],
+  hours: ["Lundi – Vendredi : 9h00 – 17h30", "Samedi : 9h00 – 13h00"],
   support: "Support disponible 24h/24, 7j/7",
   mapSrc: "https://maps.google.com/maps?q=46%20bd%20zerktouni%20ETG%205%20appt%2017%20&t=m&z=14&output=embed&iwloc=near",
   // Renseignez les liens que vous voulez afficher (vides = icône masquée)

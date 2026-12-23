@@ -11,7 +11,7 @@ export default function Pillars() {
       <div className="grid3">
         {pillars.map((p, i) => (
           <Reveal key={p.title} delay={i * 120}>
-            <div className="card"><div className="ic"><Icon name={p.icon} /></div><h3>{p.title}</h3><p>{p.text}</p></div>
+            <div className="card cardpillars"><div className="ic ic2"><Icon name={p.icon} /></div><h3>{p.title}</h3><p>{p.text}</p></div>
           </Reveal>
         ))}
       </div>

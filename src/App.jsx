@@ -3,7 +3,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import ScrollUI from "./components/ScrollUI.jsx";
-import SectionNav from "./components/SectionNav.jsx";
+// import SectionNav from "./components/SectionNav.jsx";
 import Home from "./pages/Home.jsx";
 
 // Les autres pages sont chargées à la demande (code splitting)
@@ -25,7 +25,7 @@ export default function App() {
   return (
     <>
       <ScrollUI />
-      {pathname === "/" && <SectionNav />}
+      {/* {pathname === "/" && <SectionNav />} */}
       <Header />
       <main>
         <Suspense fallback={<div className="loading" />}>
